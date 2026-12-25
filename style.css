@@ -1,0 +1,221 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Vazirmatn", sans-serif;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  color: #8a6ef8;
+  font-weight: 700;
+  line-height: 1;
+  font-size: 2rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+button {
+  background-color: #8a6ef8;
+  color: white;
+  font-family: inherit;
+  border-radius: 10px;
+  padding: 8px 53px 8px 53px;
+  border: none;
+}
+
+p {
+  font-size: 12px;
+  color: #282828;
+}
+
+.tabs {
+  display: flex;
+  gap: 24px;
+  padding: 12px 16px;
+  border: 1px dashed #8a6ef8;
+  border-radius: 10px;
+  margin: 16px;
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 10;
+}
+
+.tabs a {
+  flex-shrink: 0;
+  white-space: nowrap;
+  text-decoration: none;
+  color: #282828;
+  padding-bottom: 6px;
+}
+
+.tabs a.active {
+  color: #8a6ef8;
+  border-bottom: 2px solid #8a6ef8;
+}
+
+.intro {
+  padding: 15px;
+}
+
+.price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 60px;
+  z-index: 9;
+}
+
+
+.price .first span {
+  color: #00000059;
+  text-decoration: line-through;
+}
+
+.price .secound span {
+  color: #6308FD;
+}
+
+.text {
+  font-size: 15px;
+  text-align: justify;
+}
+
+.features {
+  padding: 16px;
+}
+
+.features h2 {
+  text-align: center;
+}
+
+.features h2 span {
+  color: #8a6ef8;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.feature-card {
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.feature-card img {
+  width: 40px;
+  margin: 0;
+}
+
+.feature-card h3 {
+  font-size: 1rem;
+}
+
+.feature-card p {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.syllabus {
+  background: #8a6ef8;
+}
+
+.syllabus h2 {
+  color: white;
+}
+
+.item {
+  background: white;
+  padding: 10px;
+  margin: 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+}
+
+h3 {
+  color: #282828;
+  padding-right: 20px;
+}
+
+.teacher h2 {
+  text-align: center;
+}
+
+.teacher h3 {
+  padding: 0;
+  margin: 0;
+  font-size: 24px;
+}
+
+.role {
+  color: #282828;
+  font-size: 16px;
+  line-height: 100%;
+}
+
+.bio {
+  color: #282828;
+  font-size: 14px;
+  text-align: justify;
+  line-height: 35px;
+}
+
+
+
+#h2 {
+  text-align: center;
+  color: #282828;
+  font-size: 20px;
+
+}
+
+.mentor-list {
+  text-align: center;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+
+.faq {
+  padding: 15px;
+}
+
+.faq h2 {
+  text-align: center;
+  font-size: 20px;
+  color: #282828;
+}
+
+.question {
+  border: 1px solid #d9d6e4;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 10px;
+}
+
+.question h3 {
+  padding: 0;
+  margin: 0;
+  font-size: 13px;
+}

@@ -1,0 +1,177 @@
+@media (min-width: 900px) {
+
+
+    header {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        text-align: right;
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 60px 40px;
+    }
+
+    header h1,
+    header p,
+    header button {
+        grid-column: 1;
+    }
+
+    header img {
+        grid-column: 2;
+        grid-row: 1 / 4;
+        margin: 0;
+        width: 100%;
+        max-width: 380px;
+    }
+
+    header button {
+        justify-self: start;
+    }
+
+    h1 {
+        font-size: 3rem;
+        line-height: 1.6;
+    }
+
+    header p {
+        font-size: 18px;
+    }
+
+
+    main {
+        display: grid;
+        grid-template-columns: 1fr 320px;
+        column-gap: 40px;
+        align-items: start;
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 40px;
+    }
+
+    main>* {
+        grid-column: 1;
+    }
+
+    main>br {
+        display: none;
+    }
+
+    .tabs {
+        justify-content: space-between;
+    }
+
+    .intro {
+        display: contents;
+    }
+
+    .intro h2,
+    .text {
+        grid-column: 1;
+        padding: 0 15px;
+    }
+
+    .text {
+        font-size: 16px;
+        line-height: 2.2;
+    }
+
+    .price {
+        display: block;
+        grid-column: 2;
+        grid-row: 1 / 13;
+        top: 20px;
+        padding: 24px 20px;
+        border-radius: 18px;
+    }
+
+    .price p {
+        display: flex;
+        justify-content: space-between;
+        margin: 14px 0;
+        font-size: 14px;
+    }
+
+    .price button {
+        width: 100%;
+        padding: 12px;
+    }
+
+
+    .feature-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 18px;
+    }
+
+    .feature-card h3 {
+        font-size: 14px;
+    }
+
+
+    .syllabus {
+        padding: 28px 38px;
+    }
+
+
+    .teacher {
+        display: grid;
+        grid-template-columns: 260px 1fr;
+        column-gap: 40px;
+    }
+
+    .teacher h2 {
+        grid-column: 1 / 3;
+    }
+
+    .teacher img {
+        grid-column: 1;
+        grid-row: 2 / 5;
+        width: 100%;
+        margin: 0;
+    }
+
+    .teacher h3,
+    .teacher .role,
+    .teacher .bio {
+        grid-column: 2;
+    }
+
+    .teacher .bio {
+        font-size: 15px;
+        line-height: 2.3;
+    }
+
+
+    .mentor-list {
+        justify-content: center;
+        gap: 34px;
+    }
+
+    .mentor {
+        width: 118px;
+    }
+
+    .mentor img {
+        width: 94px;
+        height: 94px;
+    }
+
+    .mentor:nth-child(3) img {
+        width: 136px;
+        height: 136px;
+    }
+
+    .faq {
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    .question {
+        padding: 18px 22px;
+    }
+
+    .question h3 {
+        font-size: 16px;
+    }
+
+}
